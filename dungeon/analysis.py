@@ -104,21 +104,7 @@ def classify_complexity(sizes: list[int], counts: list[int]) -> str:
 
     Big-O target: O(k) in the number of samples.  Concept: empirical analysis (Week 2).
     """
-    # SOLUTION-START bigo-classify | average consecutive ratio, then bucket by thresholds
-    ratios = [counts[i] / counts[i - 1] for i in range(1, len(counts)) if counts[i - 1] > 0]
-    if not ratios:
-        return "O(1)"
-    avg = sum(ratios) / len(ratios)
-    if avg < 1.15:
-        return "O(1)"
-    if avg < 1.6:
-        return "O(log n)"
-    if avg < 2.15:
-        return "O(n)"
-    if avg < 3.0:
-        return "O(n log n)"
-    return "O(n^2)"
-    # SOLUTION-END bigo-classify
+    raise NotImplementedError("TODO(bigo-classify): average consecutive ratio, then bucket by thresholds")
 
 
 # ======================================================================================
@@ -144,17 +130,7 @@ def asymptotic_relation(f_vals: list[float], g_vals: list[float]) -> str:
 
     Big-O target: O(k) in the number of samples.  Concept: asymptotic notation (Week 2).
     """
-    # SOLUTION-START bigo-relation | trend = last_ratio / prev_ratio; bucket <0.8 / >1.25 / else
-    ratios = [f / g for f, g in zip(f_vals, g_vals) if g != 0]
-    if len(ratios) < 2:
-        return "Theta"
-    trend = ratios[-1] / ratios[-2]
-    if trend < 0.8:
-        return "o"
-    if trend > 1.25:
-        return "omega"
-    return "Theta"
-    # SOLUTION-END bigo-relation
+    raise NotImplementedError("TODO(bigo-relation): trend = last_ratio / prev_ratio; bucket <0.8 / >1.25 / else")
 
 
 # ======================================================================================

@@ -80,29 +80,7 @@ class TraverseBFS(TraverseGraph):
         from `start`, and `parent` pointers trace the shortest path back.
         Big-O target: O(V + E).  Concept: BFS (Week 6).
         """
-        # SOLUTION-START bfs-search | reset white; grey start (d=0); queue loop colouring neighbours
-        start_vertex = self.graph.get_vertex(start)
-        if start_vertex is None:
-            return
-        for vertex in self.graph:
-            vertex.colour = "white"
-            vertex.d = sys.maxsize
-            vertex.parent = None
-        start_vertex.colour = "grey"
-        start_vertex.d = 0
-        start_vertex.parent = None
-        q = Queue()
-        q.enqueue(start_vertex)
-        while not q.is_empty:
-            current = q.dequeue()
-            for neighbour in current.get_neighbours_list():
-                if neighbour.colour == "white":
-                    neighbour.colour = "grey"
-                    neighbour.d = current.d + 1
-                    neighbour.parent = current
-                    q.enqueue(neighbour)
-            current.colour = "black"
-        # SOLUTION-END bfs-search
+        raise NotImplementedError("TODO(bfs-search): reset white; grey start (d=0); queue loop colouring neighbours")
 
     def get_shortest_path(self, start: str, dest: str) -> Optional[list[str]]:
         """Shortest room-path from `start` to `dest` as a list of room ids, or None if
@@ -158,18 +136,7 @@ class TraverseDFS(TraverseGraph):
 
         Big-O target: O(V + E) across the whole search.  Concept: recursive DFS (Week 6).
         """
-        # SOLUTION-START dfs-visit | time++ d, grey, recurse white neighbours (set parent), black, time++ f
-        self.time += 1
-        vertex.d = self.time
-        vertex.colour = "grey"
-        for neighbour in vertex.get_neighbours_list():
-            if neighbour.colour == "white":
-                neighbour.parent = vertex
-                self.dfs_visit(neighbour)
-        vertex.colour = "black"
-        self.time += 1
-        vertex.f = self.time
-        # SOLUTION-END dfs-visit
+        raise NotImplementedError("TODO(dfs-visit): time++ d, grey, recurse white neighbours (set parent), black, time++ f")
 
 
 # ======================================================================================

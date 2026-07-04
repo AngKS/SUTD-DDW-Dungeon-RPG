@@ -22,12 +22,7 @@ def count_treasure(chamber: dict) -> int:
 
     Big-O target: O(n) in the total number of chambers.  Concept: tree recursion (Week 3).
     """
-    # SOLUTION-START rec-treasure | own gold + sum of count_treasure over each sub-chamber
-    total = chamber["gold"]
-    for sub in chamber["chambers"]:
-        total += count_treasure(sub)
-    return total
-    # SOLUTION-END rec-treasure
+    raise NotImplementedError("TODO(rec-treasure): own gold + sum of count_treasure over each sub-chamber")
 
 
 # ======================================================================================
@@ -48,13 +43,4 @@ def solve_relic(n: int, source: str, target: str, auxiliary: str) -> list[str]:
 
     Big-O target: O(2^n) moves.  Concept: recursion (Week 3, `move_disks`).
     """
-    # SOLUTION-START rec-hanoi | if n==1 one move; else recurse n-1 to aux, move n, n-1 aux->target
-    moves: list[str] = []
-    if n == 1:
-        moves.append(f"Move ring 1 from {source} to {target}.")
-        return moves
-    moves.extend(solve_relic(n - 1, source, auxiliary, target))
-    moves.append(f"Move ring {n} from {source} to {target}.")
-    moves.extend(solve_relic(n - 1, auxiliary, target, source))
-    return moves
-    # SOLUTION-END rec-hanoi
+    raise NotImplementedError("TODO(rec-hanoi): if n==1 one move; else recurse n-1 to aux, move n, n-1 aux->target")

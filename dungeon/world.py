@@ -42,9 +42,7 @@ class Vertex:
         `self.neighbours` maps a neighbouring Vertex object -> its edge weight.
         Big-O target: O(1).  Concept: adjacency-list construction (Week 6).
         """
-        # SOLUTION-START graph-add-neighbour | self.neighbours[neighbour_vertex] = weight
-        self.neighbours[neighbour_vertex] = weight
-        # SOLUTION-END graph-add-neighbour
+        raise NotImplementedError("TODO(graph-add-neighbour): self.neighbours[neighbour_vertex] = weight")
 
     def get_neighbours_list(self) -> list["Vertex"]:
         """The adjacent Vertex objects (provided)."""
@@ -104,13 +102,7 @@ class Graph:
         you implemented above).
         Big-O target: O(1).  Concept: graph construction (Week 6).
         """
-        # SOLUTION-START graph-add-edge | ensure both vertices exist, then start.add_neighbour(end, weight)
-        if start_v not in self.vertices:
-            self.add_vertex(start_v)
-        if end_v not in self.vertices:
-            self.add_vertex(end_v)
-        self.vertices[start_v].add_neighbour(self.vertices[end_v], weight)
-        # SOLUTION-END graph-add-edge
+        raise NotImplementedError("TODO(graph-add-edge): ensure both vertices exist, then start.add_neighbour(end, weight)")
 
     def get_neighbours_ids(self, id_: str) -> list[str]:
         """Return the ids of the rooms adjacent to room `id_`.
@@ -119,12 +111,7 @@ class Graph:
         collect the id of each of its neighbours.
         Big-O target: O(deg) in the number of neighbours.  Concept: adjacency query (Week 6).
         """
-        # SOLUTION-START graph-neighbours-ids | get_vertex; [] if None; else the id of each neighbour
-        vertex = self.get_vertex(id_)
-        if vertex is None:
-            return []
-        return [n.id_ for n in vertex.get_neighbours_list()]
-        # SOLUTION-END graph-neighbours-ids
+        raise NotImplementedError("TODO(graph-neighbours-ids): get_vertex; [] if None; else the id of each neighbour")
 
     def __contains__(self, id_: str) -> bool:
         return id_ in self.vertices

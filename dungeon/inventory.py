@@ -26,19 +26,7 @@ def bubble_sort(array: list) -> None:
 
     Big-O target: O(n^2) worst case, O(n) best case.  Space: O(1).
     """
-    # SOLUTION-START sort-bubble | swapped-flag bubble sort; shrink n to the last swap index
-    n = len(array)
-    swapped = True
-    while swapped:
-        swapped = False
-        new_n = 0
-        for i in range(1, n):
-            if array[i] < array[i - 1]:
-                array[i - 1], array[i] = array[i], array[i - 1]
-                swapped = True
-                new_n = i
-        n = new_n
-    # SOLUTION-END sort-bubble
+    raise NotImplementedError("TODO(sort-bubble): swapped-flag bubble sort; shrink n to the last swap index")
 
 
 # ======================================================================================
@@ -52,14 +40,7 @@ def insertion_sort(array: list) -> None:
 
     Big-O target: O(n^2) worst case, O(n) best case.  Space: O(1).
     """
-    # SOLUTION-START sort-insertion | for i in 1..n: slide array[j] left while array[j] < array[j-1]
-    n = len(array)
-    for i in range(1, n):
-        j = i
-        while j > 0 and array[j] < array[j - 1]:
-            array[j - 1], array[j] = array[j], array[j - 1]
-            j -= 1
-    # SOLUTION-END sort-insertion
+    raise NotImplementedError("TODO(sort-insertion): for i in 1..n: slide array[j] left while array[j] < array[j-1]")
 
 
 # ======================================================================================
@@ -73,31 +54,7 @@ def merge_sort(array: list) -> None:
 
     Big-O target: O(n log n) in all cases.  Space: O(n) (the temporary halves).
     """
-    # SOLUTION-START sort-merge | split at mid, recurse on halves, merge back into array
-    if len(array) > 1:
-        mid = len(array) // 2
-        left = array[:mid]
-        right = array[mid:]
-        merge_sort(left)
-        merge_sort(right)
-        i = j = k = 0
-        while i < len(left) and j < len(right):
-            if left[i] < right[j]:
-                array[k] = left[i]
-                i += 1
-            else:
-                array[k] = right[j]
-                j += 1
-            k += 1
-        while i < len(left):
-            array[k] = left[i]
-            i += 1
-            k += 1
-        while j < len(right):
-            array[k] = right[j]
-            j += 1
-            k += 1
-    # SOLUTION-END sort-merge
+    raise NotImplementedError("TODO(sort-merge): split at mid, recurse on halves, merge back into array")
 
 
 # ======================================================================================
@@ -142,14 +99,7 @@ def heapsort(array: list) -> None:
 
     Big-O target: O(n log n) in all cases.  Space: O(1).
     """
-    # SOLUTION-START sort-heap | build_max_heap, then swap root to end and shrink+heapify
-    build_max_heap(array)
-    heap_end_pos = len(array) - 1
-    while heap_end_pos > 0:
-        array[0], array[heap_end_pos] = array[heap_end_pos], array[0]
-        max_heapify(array, 0, heap_end_pos)
-        heap_end_pos -= 1
-    # SOLUTION-END sort-heap
+    raise NotImplementedError("TODO(sort-heap): build_max_heap, then swap root to end and shrink+heapify")
 
 
 # Registry the engine uses to offer sorts by name (complete).

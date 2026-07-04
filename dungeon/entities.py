@@ -62,9 +62,7 @@ class Entity:
 
         Big-O target: O(1).  Concept: read-only @property (Week 4 encapsulation).
         """
-        # SOLUTION-START oop-is-alive | return True while _hp is above 0
-        return self._hp > 0
-        # SOLUTION-END oop-is-alive
+        raise NotImplementedError("TODO(oop-is-alive): return True while _hp is above 0")
 
     def take_damage(self, amount: int) -> None:
         """Reduce this entity's hp by `amount`, clamped so hp never goes below 0.
@@ -72,9 +70,7 @@ class Entity:
         Do NOT let hp go negative. Big-O target: O(1).
         Concept: encapsulation -- mutate the private field through a method (Week 4).
         """
-        # SOLUTION-START oop-take-damage | set _hp to max(0, _hp - amount)
-        self._hp = max(0, self._hp - amount)
-        # SOLUTION-END oop-take-damage
+        raise NotImplementedError("TODO(oop-take-damage): set _hp to max(0, _hp - amount)")
 
     def heal(self, amount: int) -> None:
         """Restore hp by `amount`, never exceeding max_hp."""
@@ -211,10 +207,7 @@ class Slime(Enemy):
 
         Big-O target: O(1).  Concept: polymorphism + inheritance/super() (Week 5).
         """
-        # SOLUTION-START oop-slime-resist | reduced = max(1, amount // 2); super().take_damage(reduced)
-        reduced = max(1, amount // 2)
-        super().take_damage(reduced)
-        # SOLUTION-END oop-slime-resist
+        raise NotImplementedError("TODO(oop-slime-resist): reduced = max(1, amount // 2); super().take_damage(reduced)")
 
 
 class Dragon(Enemy):
@@ -252,11 +245,7 @@ class Item:
         what makes `bubble_sort([...items...])` order them cheapest-first.
         Big-O target: O(1).  Concept: __lt__ operator overloading (Week 4/5, like Fraction).
         """
-        # SOLUTION-START oop-item-lt | if not an Item return NotImplemented; else _value < other._value
-        if not isinstance(other, Item):
-            return NotImplemented
-        return self._value < other._value
-        # SOLUTION-END oop-item-lt
+        raise NotImplementedError("TODO(oop-item-lt): if not an Item return NotImplemented; else _value < other._value")
 
     def __eq__(self, other: object) -> bool:
         if not isinstance(other, Item):
