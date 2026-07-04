@@ -47,6 +47,14 @@ python play.py
 
 You only ever edit files in `dungeon/`. Run `python -m pytest` as often as you like.
 
+## Companion slides
+
+The workshop's slide deck lives in this repo, so you never have to leave it:
+
+- **[Full deck (PDF)](assets/DDW_Workshop_Companion_Deck.pdf)** — download/open in your browser.
+- [PowerPoint source (.pptx)](assets/DDW_Workshop_Companion_Deck.pptx) — same deck, editable.
+- Or just **[read every slide inline at the bottom of this README](#the-slides-readable-inline)** — all 21 slides are embedded below the reference sections.
+
 ## How the game teaches each concept
 
 | Concept | In the game | You implement | Course week |
@@ -104,6 +112,54 @@ dungeon/
 tests/                  pytest suite -- your green-check feedback loop
 scripts/make_starter.py regenerate the starter from a solution
 docs/                   research notes + cheat sheet
+assets/                 companion slide deck (PDF + PPTX) and per-slide images
 ```
 
 Standard library only (Python 3.10+). Works on macOS, Linux, and Windows terminals.
+
+## The slides, readable inline
+
+The full 21-slide companion deck ([PDF](assets/DDW_Workshop_Companion_Deck.pdf) ·
+[PPTX](assets/DDW_Workshop_Companion_Deck.pptx)), embedded so you can read along right here:
+
+![Slide 1](assets/slides/slide-01.png)
+
+![Slide 2](assets/slides/slide-02.png)
+
+![Slide 3](assets/slides/slide-03.png)
+
+![Slide 4](assets/slides/slide-04.png)
+
+![Slide 5](assets/slides/slide-05.png)
+
+![Slide 6](assets/slides/slide-06.png)
+
+![Slide 7](assets/slides/slide-07.png)
+
+![Slide 8](assets/slides/slide-08.png)
+
+![Slide 9](assets/slides/slide-09.png)
+
+![Slide 10](assets/slides/slide-10.png)
+
+![Slide 11](assets/slides/slide-11.png)
+
+![Slide 12](assets/slides/slide-12.png)
+
+![Slide 13](assets/slides/slide-13.png)
+
+![Slide 14](assets/slides/slide-14.png)
+
+![Slide 15](assets/slides/slide-15.png)
+
+![Slide 16](assets/slides/slide-16.png)
+
+![Slide 17](assets/slides/slide-17.png)
+
+![Slide 18](assets/slides/slide-18.png)
+
+![Slide 19](assets/slides/slide-19.png)
+
+![Slide 20](assets/slides/slide-20.png)
+
+![Slide 21](assets/slides/slide-21.png)
